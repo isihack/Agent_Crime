@@ -1,1 +1,0 @@
-Upload app.py, requirements.txt and .streamlit/config.toml to GitHub. Deploy app.py in Streamlit Community Cloud. Click Prepare dashboard on first run. Training may exceed cloud memory; run locally and transfer the four generated assets if needed. Satellite tiles require internet. The assistant is rule-based, not an LLM agent. ZIP-level data only.
